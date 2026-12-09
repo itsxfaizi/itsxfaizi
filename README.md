@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @itsxfaizi
-- 👀 I’m interested in ABAP , Fiori and javascript
-- 🌱 I’m currently learning ABAP, Javascript
-- 💞️ I’m looking to collaborate on abap
+- 👀 I’m interested in ABAP , Fiori , javascript , typescript and Rust
+- 💞️ I’m looking to collaborate on on projects
 
 
 <!---
